@@ -24,3 +24,4 @@ opspulse/
 ├── server.js        # Express API server & OS/Bash integration
 ├── package.json     # Backend dependencies
 └── .gitignore
+<img width="1872" height="892" alt="image" src="https://github.com/user-attachments/assets/2485b938-d021-4c1a-9921-53cf6d7f39c5" />
